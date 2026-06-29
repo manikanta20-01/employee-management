@@ -13,7 +13,28 @@ type EmployeeStatus : String enum {
 };
 
 type DocumentType : String enum {
-    Aaddhar;
+    Aadhar;
     PAN;
     Passport;
+}
+
+type AttendanceStatus : String enum {
+    Present;
+    Absent;
+    HalfDay;
+    WFH;
+}
+
+type LeaveStatus : String enum {
+    Pending;
+    Approved;
+    Rejected;
+}
+
+type LeaveType : String enum {
+    Casual;
+    Sick;
+    Earned;
+    Maternity;
+    Paternity;
 }

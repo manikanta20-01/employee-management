@@ -9,7 +9,7 @@ using {
     employee.db.profile.Address,
     employee.db.profile.Document,
     employee.db.profile.EmergencyContact,
-}
+} from '../db/schema';
 
 service EmployeeService {
     entity Employees    as projection on Employee;

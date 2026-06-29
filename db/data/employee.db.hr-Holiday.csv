@@ -1,0 +1,11 @@
+ID,holidayName,holidayDate,description,isOptional
+11111111-1111-1111-1111-111111111111,Republic Day,2025-01-26,National Holiday,false
+22222222-2222-2222-2222-222222222222,Independence Day,2025-08-15,National Holiday,false
+33333333-3333-3333-3333-333333333333,Gandhi Jayanti,2025-10-02,National Holiday,false
+44444444-4444-4444-4444-444444444444,Christmas,2025-12-25,Festival,false
+55555555-5555-5555-5555-555555555555,New Year,2025-01-01,Public Holiday,false
+66666666-6666-6666-6666-666666666666,May Day,2025-05-01,Labour Day,false
+77777777-7777-7777-7777-777777777777,Diwali,2025-10-20,Festival,true
+88888888-8888-8888-8888-888888888888,Ramzan Eid,2025-03-31,Festival,true
+99999999-9999-9999-9999-999999999999,Ugadi,2025-03-30,Regional Holiday,true
+aaaaaaaa-aaaa-aaaa-aaaa-aaaaaaaaaaaa,Pongal,2025-01-14,Festival,true
